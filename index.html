@@ -19,20 +19,20 @@ developer, HTML">
 <body> 
     <header>
         <canvas id="logo" width="150" height="120">Dagmawit Biniyam Logo</canvas>
-       <button type="button"
+       <button type="button"  class="btn"
 onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 <dialog id="hireDialog">
 <h2>Available for internships</h2>
 <p>I am available for internships and freelance web projects from June 2027.</p>
 <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf"
 download>download my CV</a>.</p>
-<button type="button"
+<button class="btn" type="button"
 onclick="document.getElementById('hireDialog').close()">Close</button>
 </dialog> 
         <h1 ">Dagmawit Biniyam</h1> 
     <img src="images/profile.jpg" alt="Portrait of me smiling" 
      title="Dagmawit Biniyam" width="200" height="200">
-    <p>Software Engineering student and aspiring web developer.</p> 
+    <p class="tagline">Software Engineering student and aspiring web developer.</p> 
 <nav> 
     <a href="#about">About</a> | 
     <a href="#skills">Skills</a> | 
@@ -139,19 +139,19 @@ optimum="1">10%</meter>
 <hr>
 <section id="projects">
     <h2>Projects</h2>
-<article> 
+<article class="card"> 
     <h3>Blood bank Managment System</h3> 
     <img src="images/project-blood.PNG" alt="Screenshot of the system accepting blood donor's informaation" 
 width="400" height="250"> 
     <p>A system that accept, store and update donors information for the purpose of centeralizing the blood bank anagment system.</p> 
 </article>
-<article>
-        <h3>Rental managment system</h3> 
-    <p>A c++ program with a data base that makes rental system reliable, easy and user-friendly.</p> 
+<article class="card">
+        <h3>Rental managment system</h3>
     <img src="images/project-rental.PNG" alt="Screenshot of the system while adding property description." 
 width="400" height="250"> 
+<p>A c++ program with a data base that makes rental system reliable, easy and user-friendly.</p> 
 </article>
-<article>
+<article class="card">
     <h3>Railway managment system</h3>
     <p>It is a system analysis documentation that studies all requirent for building the syste And as a front end student in the near future with my team mates, we will implement it .</p>
     <p><a href="projects.html">See all my projects →</a></p> 
@@ -392,8 +392,8 @@ pattern="0[79][0-9]{8}" title="10 digits starting with 09 or 07">
 <br>
 <input type="checkbox" id="copy" name="copy" value="yes">
 <label for="copy">Send me a copy of this message</label>
-<button type="submit">Send Message</button>
-<button type="reset">Clear</button>
+<button class="btn" type="submit">Send Message</button>
+<button class="btn" type="reset">Clear</button>
 </form>
 </main>
 <footer>

@@ -13,6 +13,12 @@ body {
     background-color:#c5c5ae;
     font-family: "Averia Serif Libre", serif;
 }
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+line-height: 1.2;
+font-weight: 600;
+}
+
 h1 {
 color: #5B4738;
 font-size:2.5rem;
@@ -31,6 +37,27 @@ h3{
     color:#5B4738;
     font-size: 1.2rem;
 }
+/* ---------- Components ---------- */
+.tagline {
+text-align: center;
+font-size: 1.2rem;
+color: #5a6b7d;
+letter-spacing: 1px;
+}
+.btn {
+background-color: #1b1c1e;
+color: white;
+font-family: inherit; 
+font-size: 1rem;
+border: none;
+cursor: pointer;
+}
+.btn-secondary {
+background-color: #5a6b7d;
+}
+.card {
+background-color: white;
+}
 mark {
 background-color: rgba(152, 106, 32, 0.35);}
 a {
@@ -44,3 +71,21 @@ font-style: italic;
 code, pre {
 font-family:'Courier New', monospace;
 }
+#contact {
+background-color: #d1d3d6;
+}
+nav a {
+font-weight: 600;
+text-transform: uppercase;
+font-size: 0.9rem;
+}
+.card > p {
+color: #56793c;
+}
+h2 + p {
+font-size: 1.1rem;
+}
+legend ~ label {
+font-weight: 600;
+}
+
