@@ -1,11 +1,46 @@
-/* ==========================================
-   Portfolio stylesheet — Abebe Kebede
-   ========================================== */
-/* ---------- Base ---------- */
-body {
-    background-color: #e0e5ed;   /* very light grey-blue */
-    font-family: Arial, sans-serif;
+/* Palette
+Primary #1f5fa8 (blue, same as the logo)
+Dark #22313f (text)
+Accent hsl(37, 91%, 55%) (orange)
+Light #f4f6f9 (page background)
+brown #5B4738
+green  #A4A569
+*/
+html{
+    font-size:16px;
 }
-/* h1 {
-    color: orange;   /* test colour, replaced in Lab 16 */
-} */
+body {
+    background-color:#c5c5ae;
+    font-family: "Averia Serif Libre", serif;
+}
+h1 {
+color: #5B4738;
+font-size:2.5rem;
+text-align: center;
+font-weight: 700;
+text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+h2 {
+color: #5B4738; 
+font-size: 1.8rem;
+text-transform: uppercase;
+letter-spacing: 2px;
+font-weight: 600;
+}
+h3{
+    color:#5B4738;
+    font-size: 1.2rem;
+}
+mark {
+background-color: rgba(152, 106, 32, 0.35);}
+a {
+color: #5B4738;
+text-decoration: none; 
+}
+blockquote {
+font-size: 1.2em; /* 1.2 × the size of its parent */
+font-style: italic;
+}
+code, pre {
+font-family:'Courier New', monospace;
+}
