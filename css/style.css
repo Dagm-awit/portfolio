@@ -10,7 +10,7 @@ html{
     font-size:16px;
 }
 body {
-    background-color:#c5c5ae;
+    background-color:#f6f6ef;
     font-family: "Averia Serif Libre", serif;
 }
 /* ---------- Headings ---------- */
@@ -58,6 +58,9 @@ background-color: #5a6b7d;
 .card {
 background-color: white;
 }
+.card*:hover{
+background-color: rgb(242, 220, 220);
+}
 mark {
 background-color: rgba(152, 106, 32, 0.35);}
 a {
@@ -82,10 +85,70 @@ font-size: 0.9rem;
 .card > p {
 color: #56793c;
 }
+.card :hover {
+background-color: #d0dac9;
+}
 h2 + p {
 font-size: 1.1rem;
 }
 legend ~ label {
 font-weight: 600;
 }
-
+input[type=text;],
+input[type=email;],
+input[type=number;],
+input[type=date;],
+select,
+textarea {
+border: 2px solid #f2f3f5;
+font-family: inherit;
+font-size: 1rem;
+}
+abbr[title] {
+cursor: help;
+text-decoration: underline dotted;
+}
+[class*="btn"] {
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+/* ---------- Link icons ---------- */
+a[href^="https"]::after {
+content: " ↗ "; /* leaves this site */
+}
+a[href^="mailto"]::before {
+content: "✉ ";
+}
+a[href^="tel"]::before {
+content: "☎ ";
+}
+a[download]::before {
+content: "⬇ ";}
+h2::before {
+content: "// ";
+color: hsl(37, 48%, 13%); /* accent orange */
+}
+a[href$=".html"]::after{
+    content:" →;"
+}
+h2 + p::first-line {
+font-weight: 600;
+}
+a link{
+    color: #1f5fa8;;
+}
+a:visited { color: #6a3fa0; } 
+a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }
+a:active { color: #b03a2e; } 
+.btn:hover {
+background-color: #edeef0; 
+color:#1b1c1e;}
+.btn-secondary:hover {
+background-color: #445566;
+}
+ol li:first-child {
+font-weight: 600;
+}
+tbody tr:nth-child(odd) {
+background-color: #eef2f7;
+}
