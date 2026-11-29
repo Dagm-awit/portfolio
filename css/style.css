@@ -1,24 +1,38 @@
 /* Palette
-Primary #1f5fa8 (blue, same as the logo)
-Dark #22313f (text)
-Accent hsl(37, 91%, 55%) (orange)
-Light #f4f6f9 (page background)
 brown #5B4738
 green  #A4A569
 */
 html{
     font-size:16px;
 }
+* {
+box-sizing: border-box;
+}
 body {
     background-color:#f6f6ef;
     font-family: "Averia Serif Libre", serif;
+    margin: 0;
+}
+main {
+max-width:1200px;
+margin: 0 auto;
+padding: 0 1rem;
+}
+header {
+text-align: center;
+padding: 2rem 1rem;
+}
+footer {
+text-align: center;
+padding: 1.5rem 1rem;
+margin-top: 3rem;
 }
 /* ---------- Headings ---------- */
+
 h1, h2, h3 {
 line-height: 1.2;
 font-weight: 600;
 }
-
 h1 {
 color: #5B4738;
 font-size:2.5rem;
@@ -38,6 +52,21 @@ h3{
     font-size: 1.2rem;
 }
 /* ---------- Components ---------- */
+#logo,
+header img {
+display: block;
+margin: 0 auto 1rem;
+}
+nav a {
+display: inline-block;
+padding: 0.5rem 1rem;
+margin: 0.25rem;
+border: 2px solid #1f5fa8;
+}
+header img {
+border: 4px solid rgb(243, 230, 230);
+border-radius: 50%; /* rounds the corners into a circle */
+}
 .tagline {
 text-align: center;
 font-size: 1.2rem;
@@ -56,13 +85,17 @@ cursor: pointer;
 background-color: #5a6b7d;
 }
 .card {
-background-color: white;
+background-color: white ;
+border: 1px solid #c6c9cd;
+border-left: 4px solid #5B4738;
+padding: 1rem 1.5rem;
+margin: 1rem 0;
 }
-.card*:hover{
-background-color: rgb(242, 220, 220);
+.card:hover{
+background-color: rgb(245, 240, 240);
 }
 mark {
-background-color: rgba(152, 106, 32, 0.35);}
+background-color: rgba(245, 244, 242, 0.35);}
 a {
 color: #5B4738;
 text-decoration: none; 
@@ -83,21 +116,19 @@ text-transform: uppercase;
 font-size: 0.9rem;
 }
 .card > p {
-color: #56793c;
+color: #865c29;
 }
-.card :hover {
-background-color: #d0dac9;
-}
+
 h2 + p {
 font-size: 1.1rem;
 }
 legend ~ label {
 font-weight: 600;
 }
-input[type=text;],
-input[type=email;],
-input[type=number;],
-input[type=date;],
+input[type=text],
+input[type=email],
+input[type=number],
+input[type=date],
 select,
 textarea {
 border: 2px solid #f2f3f5;
@@ -128,8 +159,12 @@ h2::before {
 content: "// ";
 color: hsl(37, 48%, 13%); /* accent orange */
 }
+label[for^="lvl"] {
+display: inline-block;
+width: 7rem;
+}
 a[href$=".html"]::after{
-    content:" →;"
+    content:" →"
 }
 h2 + p::first-line {
 font-weight: 600;
@@ -151,4 +186,59 @@ font-weight: 600;
 }
 tbody tr:nth-child(odd) {
 background-color: #eef2f7;
+}
+section,
+aside {
+margin: 2rem 0;
+padding: 1.5rem;
+}
+aside {
+border-left: 6px solid hsl(37, 69%, 20%);
+}
+
+.card img,
+video {
+display: block;
+max-width: 100%; 
+height: auto; 
+}
+iframe {
+display: block;
+max-width: 100%; 
+}
+.btn {
+padding: 0.6rem 1.2rem;
+margin: 0.5rem 0.25rem 0 0;
+}
+fieldset {
+margin: 0 0 1rem;
+padding: 1rem;
+border: 2px solid #d5dde8;
+}
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+padding: 0.4rem;
+}
+/* ---------- Tables ---------- */
+table {
+border-collapse: collapse;
+margin: 1rem 0;
+background-color: white;
+}
+th,
+td {
+border: 1px solid #c5d0de; 
+padding: 0.5rem 0.75rem; 
+}
+caption {
+font-weight: 600;
+padding: 0.5rem;
+}
+/* ---------- Lists ---------- */
+ul ul {
+list-style-type: square; 
 }
