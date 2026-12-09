@@ -310,3 +310,34 @@ footer {
     background-color: #5B4738;
     color: rgba(255, 255, 255, 0.8);
 }
+/* ==========================================
+Chapter 3 Part II
+========================================== */
+/* ---------- Lab 21: Float and overflow ---------- */
+.screenshot {
+float: left;
+width: 45%;
+margin: 0 1.5rem 1rem 0; 
+}
+.card h3,
+.card details {
+clear: both;
+}
+.card {
+overflow: auto; 
+}
+pre {
+background-color: #5e758a;
+color: #dae5f5;
+padding: 1rem;
+overflow:auto;
+}
+#about h3
+{
+    float: left;
+    margin: 1rem 1rem 0  0;
+}
+#about p
+{
+    clear: both;
+}
