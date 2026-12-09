@@ -17,7 +17,7 @@ developer, HTML">
 <link rel="icon" type="image/png" href="images/favicon.png">
 </head> 
 <body> 
-    <header>
+    <header id="top">
         <canvas id="logo" width="150" height="120">Dagmawit Biniyam Logo</canvas>
        <button type="button"  class="btn"
 onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
@@ -33,7 +33,9 @@ onclick="document.getElementById('hireDialog').close()">Close</button>
     <img src="images/profile.jpg" alt="Portrait of me smiling" 
      title="Dagmawit Biniyam" width="200" height="200">
     <p class="tagline">Software Engineering student and aspiring web developer.</p> 
-<nav> 
+
+    </header>
+    <nav> 
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
@@ -41,7 +43,6 @@ onclick="document.getElementById('hireDialog').close()">Close</button>
     <a href="#contact">Contact</a>
     <a href="projects.html">All Projects</a> 
 </nav>
-    </header>
     <hr> 
     <main>
       <section id="about">  
@@ -152,7 +153,7 @@ width="400" height="250">
 <p>A c++ program with a data base that makes rental system reliable, easy and user-friendly.</p> 
 </article>
 <article class="card">
-    <h3>Railway managment system</h3>
+    <h3>Railway managment system <span class="badge">New</span></h3>
     <p>It is a system analysis documentation that studies all requirent for building the syste And as a front end student in the near future with my team mates, we will implement it .</p>
     <p><a href="projects.html">See all my projects →</a></p> 
 </article>
@@ -449,5 +450,6 @@ cty.fillStyle = "black";
 cty.fillText("Java", 217, 135);
 
 </script>
+<a href="#top" class="back-to-top">↑ Top</a>
 </body> 
 </html> 
