@@ -4,13 +4,31 @@ Portfolio stylesheet — Dagmawit Biniyam
 ========================================== */
 
 /* ---------- Color Palette ----------
-Primary Brown:   #5B4738
-Dark Brown:      #3b2a1d
-Light Background: #f6f6ef
-Accent Green:    #A4A569
--------------------------------------- */
+/* ---------- Variables ---------- */
+:root {
+    /* Brand colours */
+    --primary: #5B4738;
+    --primary-dark: #3b2a1d;
+    --accent: #A4A569;
+    --accent-dark: #85864f;
 
+    /* Text colours */
+    --text: #3b2a1d;
+    --muted: #6A5140;
 
+    /* Background colours */
+    --bg: #f6f6ef;
+    --surface: #ffffff;
+    --soft: #EEE9DC;
+
+    /* Borders and effects */
+    --border: #d5cfc7;
+    --overlay: rgba(246, 246, 239, 0.88);
+
+    /* Reusable dimensions */
+    --space: 1rem;
+    --radius: 0.5rem;
+}
 /* ----------  BASE ---------- */
 
 html {
@@ -20,7 +38,7 @@ html {
     box-sizing: border-box;
 }
 body {
-    background-color: #f6f6ef;
+    background-color:var(--bg);
     font-family: "Averia Serif Libre", serif;
     margin: 0;
 }
@@ -28,9 +46,9 @@ body {
 header {
     text-align: center;
     padding: 2rem 1rem;
-    background-image: url("../images/pattern.png"),
-        linear-gradient(135deg, #dfdfdf, #947d37);
-    color: rgb(232, 215, 215);
+     background-image: url("../images/pattern.png"),
+    linear-gradient(135deg, var(--primary-dark), var(--accent));
+    color: white;
 }
 header h1 {
     color: white;
@@ -39,7 +57,7 @@ header .tagline {
     color: rgba(255, 255, 255, 0.85);
 }
 header img {
-    border: 4px solid rgb(243, 230, 230);
+     border: 4px solid white;
     border-radius: 50%;
 }
 header nav a:link,
@@ -48,8 +66,8 @@ header nav a:visited {
     border-color: rgba(255, 255, 255, 0.6);
 }
 header nav a:hover {
-    background-color: #f5f3f1;
-    color: #5B4738;
+    background-color: var(--bg);
+    color: var(--primary);
 }
 
 header.btn {
@@ -62,25 +80,25 @@ h1, h2, h3 {
     font-weight: 600;
 }
 h1 {
-    color: #5B4738;
+    color: var(--primary);
     font-size: 2.5rem;
     text-align: center;
     font-weight: 700;
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
 h2 {
-    color: #5B4738;
+    color: var(--primary);
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
 h3 {
-    color: #5B4738;
+    color: var(--primary);
     font-size: 1.2rem;
 }
 h2::before {
     content: "// ";
-    color: #3b2a1d;
+    color: var(--primary-dark);
 }
 h2 + p {
     font-size: 1.1rem;
@@ -110,9 +128,12 @@ nav a {
 }
 
 .btn {
-    background-image: radial-gradient(
-        circle at top left, #5B4738, #9b8c81 70%
+    background-image: linear-gradient(
+        135deg,
+        var(--primary-dark),
+        var(--primary)
     );
+    border-radius: var(--radius);
     color: white;
     font-family: inherit;
     font-size: 1rem;
@@ -122,33 +143,35 @@ nav a {
     margin: 0.5rem 0.25rem 0 0;
 }
 .btn-secondary {
-    background-color: #A4A569;
+    .btn-secondary {
+    background-color: var(--accent);
 }
 [class*="btn"] {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
 .btn:hover {
-    background-color: #edeef0;
-    color: #3b2a1d;
+     background-color: var(--soft);
+    color: var(--primary-dark);
 }
 
 .btn-secondary:hover {
-    background-color: #85864f;
+     background-color: var(--accent-dark);
 }
 
 .card {
-    background-color: white;
-    border: 1px solid #d5cfc7;
-    border-left: 4px solid #5B4738;
+background-color: var(--surface);
+border: 1px solid var(--border);
+border-left: 4px solid var(--primary);
     padding: 1rem 1.5rem;
     margin: 1rem 0;
 }
 .card > p {
-    color: #865c29;
+    .card > p {
+    color: var(--muted);
 }
 .card:hover {
-    background-color: #f5f0f0;
+    background-color: var(--soft);
 }
 .card img {
     opacity: 0.85;
@@ -165,18 +188,18 @@ nav a {
 }
 
 a {
-    color: #5B4738;
-    text-decoration: none;
+    color: var(--primary);
 }
+
 a:visited {
-    color: #6a5140;
+    color: var(--muted);
 }
 a:hover {
-    color: #947d37;
+    color: var(--accent-dark);
     text-decoration: underline;
 }
 a:active {
-    color: #3b2a1d;
+     color: var(--primary-dark);
 }
 a[href^="https"]::after {
     content: " ↗ ";
@@ -199,7 +222,7 @@ a[href$=".html"]::after {
 }
 
 mark {
-    background-color: rgba(195, 198, 12, 0.25);
+     background-color: rgba(164, 165, 105, 0.25);
 }
 blockquote {
     font-size: 1.2rem;
@@ -207,6 +230,8 @@ blockquote {
 }
 code, pre {
     font-family: "Courier New", monospace;
+ background-color: var(--primary-dark);
+    color: var(--bg);
 }
 abbr[title] {
     cursor: help;
@@ -221,9 +246,11 @@ ul ul {
 }
 
 aside {
-    border-left: 6px solid #3b2a1d;
+    border-left: 6px solid var(--primary-dark);
     background-image: radial-gradient(
-        circle at top left, #fff3dc, white 70%
+        circle at top left,
+        var(--soft),
+        var(--surface) 70%
     );
 }
 
@@ -239,11 +266,10 @@ aside {
 table {
     border-collapse: collapse;
     margin: 1rem 0;
-    background-color: white;
+   background-color: var(--surface);
 }
-
 th, td {
-    border: 1px solid #d5cfc7;
+    border: 1px solid var(--border);
     padding: 0.5rem 0.75rem;
 }
 
@@ -253,13 +279,13 @@ caption {
 }
 
 tbody tr:nth-child(odd) {
-    background-color: #f1eee8;
+    background-color: var(--soft);
 }
 /* ----------  forms ---------- */
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #d5cfc7;
+    border: 2px solid var(--border);
 }
 
 legend ~ label {
@@ -272,6 +298,8 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
+background-color: var(--surface);
+color: var(--text);
     border: 2px solid #d5cfc7;
     font-family: inherit;
     font-size: 1rem;
@@ -289,10 +317,10 @@ label[for^="lvl"] {
 }
 /* ---------- contact ---------- */
 #contact {
-    background-color: #f6f6ef;
+    background-color: var(--bg);
     background-image: linear-gradient(
-        rgba(235, 225, 225, 0.88),
-        rgba(255, 255, 255, 0.88)
+        var(--overlay),
+        var(--overlay)
     ), url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -307,8 +335,8 @@ footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
-    background-color: #5B4738;
-    color: rgba(255, 255, 255, 0.8);
+ background-color: var(--primary);
+color: rgba(255, 255, 255, 0.8);
 }
 /* ==========================================
 Chapter 3 Part II
@@ -325,6 +353,7 @@ clear: both;
 }
 .card {
 overflow: auto; 
+border-radius: var(--radius);
 }
 pre {
 background-color: #5e758a;
@@ -345,7 +374,7 @@ overflow:auto;
 body > nav {
 position: sticky;
 top: 0;
-background-color:  #2e322d;
+ background-color: var(--primary-dark);
 text-align: center;
 padding: 0.5rem;
 }
@@ -353,8 +382,8 @@ a.back-to-top {
 position: fixed;
 bottom: 1.5rem;
 right: 1.5rem;
-background-color: hsl(37, 60%, 74%);
-color: #22313f;
+background-color: var(--accent);
+color: var(--primary-dark);
 padding: 0.5rem 0.8rem;
 font-weight: 800;
 }
@@ -365,8 +394,8 @@ position: relative;
 position: absolute;
 top: 0.75rem;
 right: 0.75rem;
-background-color: hsl(37, 22%, 39%);
-color: #f2f4f6;
+background-color: var(--primary);
+color: white;
 font-size: 0.75rem;
 padding: 0.2rem 0.6rem;
 border-radius: 1rem;
@@ -387,12 +416,13 @@ a.back-to-top {
     position: absolute; 
     top: 50%; 
     left: 50%; 
+    border-radius: var(--radius);
     transform: translate(-50%, -50%); 
     width: 90%; 
     max-width: 420px; 
     padding: 2rem; 
-    background-color: white; 
-    border: 1px solid #d5dde8; 
+    background-color: var(--surface);
+    border: 1px solid var(--border); 
     text-align: center; 
 } 
  nav a:hover{
@@ -443,9 +473,10 @@ gap: 0.75rem;
 } 
 .contact-links p { 
 margin: 0; 
+border-radius: var(--radius);
 padding: 0.4rem 0.8rem; 
-background-color: white; 
-border: 1px solid #d5dde8; 
+background-color: var(--surface);
+border: 1px solid var(--border);
 } 
 .skill-levels
 {
@@ -474,6 +505,6 @@ dl
 { display: grid; 
 grid-template-columns:max-content 1fr;
  column-gap: 1rem; }
- dd{
+dd{
     margin-left: 0;
  }
