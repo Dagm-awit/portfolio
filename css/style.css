@@ -142,7 +142,6 @@ nav a {
     padding: 0.6rem 1.2rem;
     margin: 0.5rem 0.25rem 0 0;
 }
-.btn-secondary {
     .btn-secondary {
     background-color: var(--accent);
 }
@@ -166,7 +165,6 @@ border-left: 4px solid var(--primary);
     padding: 1rem 1.5rem;
     margin: 1rem 0;
 }
-.card > p {
     .card > p {
     color: var(--muted);
 }
@@ -230,7 +228,7 @@ blockquote {
 }
 code, pre {
     font-family: "Courier New", monospace;
- background-color: var(--primary-dark);
+ 
     color: var(--bg);
 }
 abbr[title] {
@@ -508,3 +506,83 @@ grid-template-columns:max-content 1fr;
 dd{
     margin-left: 0;
  }
+ /* ---------- Lab 26: Responsive design ---------- */ 
+img { 
+max-width: 100%;   
+height: auto; 
+} 
+fieldset { 
+    min-width: 0; 
+} 
+ 
+select, 
+textarea { 
+    max-width: 100%; 
+} 
+.table-wrap { 
+    overflow-x: auto; 
+} 
+@media (max-width: 900px) { 
+    .project-grid { 
+        grid-template-columns: repeat(2, 1fr); 
+    } 
+} 
+@media (max-width: 600px) { 
+    header { 
+        flex-direction: column; 
+    } 
+ 
+    .hero-text, 
+    .hero-text h1, 
+    .hero-text .tagline { 
+        text-align: center; 
+    } 
+ 
+    h1 { 
+        font-size: 2rem; 
+    } 
+ 
+    .project-grid, 
+    .skills-grid { 
+        grid-template-columns: 1fr; 
+    } 
+ 
+    .screenshot { 
+        float: none; 
+        width: 100%; 
+        margin: 0 0 1rem; 
+    } 
+ 
+    section, 
+    aside { 
+        padding: 1rem; 
+    } 
+ 
+    nav a { 
+        padding: 0.3rem 0.6rem; 
+        font-size: 0.8rem; 
+    } 
+ 
+    footer { 
+        flex-direction: column; 
+    } 
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #D0B08C;
+        --primary-dark: #3b2a1d;
+        --accent: #C1C38A;
+        --accent-dark: #A4A569;
+        --text: #F1E9DD;
+        --muted: #C0B4A5;
+        --bg: #17130F;
+        --surface: #29231D;
+        --soft: #342C23;
+        --border: #514437;
+        --overlay: rgba(23, 19, 15, 0.90);
+    }
+    mark {
+        color: var(--text);
+    }
+}
+ 
